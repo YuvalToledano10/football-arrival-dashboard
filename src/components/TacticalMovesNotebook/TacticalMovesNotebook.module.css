@@ -1,0 +1,21 @@
+.panel { background: linear-gradient(160deg, rgba(24,39,35,.96), rgba(15,27,24,.98)); border: 1px solid rgba(196,224,215,.11); border-radius: 18px; padding: 1.15rem; box-shadow: 0 20px 55px rgba(0,0,0,.25); }
+.eyebrow { color: #70deb0; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.title { margin: .25rem 0 1rem; font-size: 1.15rem; color: #f4faf8; }
+.saveRow { display: flex; gap: .4rem; margin-bottom: .4rem; }
+.saveRow input { flex: 1; background: rgba(6,14,12,.5); border: 1px solid rgba(196,224,215,.16); border-radius: 8px; padding: .5rem .6rem; color: #eef6f3; font: inherit; font-size: .72rem; }
+.saveRow input:disabled { opacity: .5; }
+.saveRow button { border: 1px solid rgba(255,229,134,.32); background: rgba(255,229,134,.1); color: #ffe586; border-radius: 8px; padding: .5rem .7rem; font: 650 .68rem inherit; cursor: pointer; white-space: nowrap; }
+.saveRow button:disabled { opacity: .4; cursor: not-allowed; }
+.hint { color: #61766f; font-size: .62rem; margin: 0 0 .9rem; }
+.empty { color: #61766f; font-size: .68rem; line-height: 1.5; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.list li { border: 1px solid rgba(196,224,215,.1); background: rgba(255,255,255,.02); border-radius: 10px; padding: .6rem .7rem; }
+.moveInfo { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: .5rem; }
+.moveInfo strong { color: #edf5f2; font-size: .78rem; }
+.moveInfo small { color: #647b74; font-size: .6rem; }
+.moveActions { display: flex; gap: .35rem; }
+.moveActions button { flex: 1; border: 1px solid rgba(196,224,215,.14); background: rgba(255,255,255,.03); color: #c5d5d0; border-radius: 7px; padding: .4rem; font: 650 .62rem inherit; cursor: pointer; }
+.moveActions button:disabled { opacity: .4; cursor: not-allowed; }
+.play { border-color: rgba(112,222,176,.32) !important; background: rgba(112,222,176,.1) !important; color: #70deb0 !important; flex: 1.4 !important; }
+.remove { flex: .5 !important; color: #61766f !important; }
+.remove:hover:not(:disabled) { color: #ff9daf !important; }

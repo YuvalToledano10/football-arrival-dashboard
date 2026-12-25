@@ -1,0 +1,17 @@
+.marker { cursor: grab; outline: none; touch-action: none; transition: transform 180ms ease, filter 160ms ease; }
+.marker:hover, .marker:focus-visible { filter: drop-shadow(0 0 1.7px rgba(255, 229, 134, .95)); }
+.dragging { cursor: grabbing; transition: transform 35ms linear, filter 160ms ease; filter: drop-shadow(0 0 2px rgba(255, 229, 134, 1)); }
+.connected { filter: drop-shadow(0 0 2.2px rgba(255, 229, 134, .95)); }
+.hoverHint { opacity: 0; pointer-events: none; transition: opacity 140ms ease, transform 140ms ease; transform: translateY(.7px); }
+.marker:hover .hoverHint, .marker:focus-visible .hoverHint { opacity: 1; transform: translateY(0); }
+.hoverHint rect { fill: rgba(5, 20, 15, .94); stroke: rgba(255, 229, 134, .7); stroke-width: .15; vector-effect: non-scaling-stroke; }
+.hoverHint text { fill: #fff4bc; font-size: 1.2px; font-weight: 700; direction: rtl; }
+.connectionRing { fill: none; stroke: #ffe586; stroke-width: .42; stroke-dasharray: 1.2 .72; vector-effect: non-scaling-stroke; animation: rotateRing 7s linear infinite; transform-box: fill-box; transform-origin: center; }
+.halo { fill: rgba(255, 229, 134, .08); stroke: rgba(255, 229, 134, .55); stroke-width: .25; stroke-dasharray: .55 .55; vector-effect: non-scaling-stroke; }
+.shadow { fill: rgba(3, 12, 9, .35); }
+.body { fill: #f8fbfa; stroke: #14221e; stroke-width: .28; vector-effect: non-scaling-stroke; }
+.panel { fill: #17231f; stroke: #17231f; stroke-width: .12; stroke-linejoin: round; }
+.seams { fill: none; stroke: #47534f; stroke-width: .24; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.highlight { fill: rgba(255, 255, 255, .9); }
+@keyframes rotateRing { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .connectionRing { animation: none; } .hoverHint { transition: none; } }

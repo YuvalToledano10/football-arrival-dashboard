@@ -1,0 +1,15 @@
+.panel { background: linear-gradient(160deg, rgba(24,39,35,.96), rgba(15,27,24,.98)); border: 1px solid rgba(196,224,215,.11); border-radius: 18px; padding: 1.15rem; box-shadow: 0 20px 55px rgba(0,0,0,.25); }
+.eyebrow { color: #70deb0; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.title { margin: .25rem 0 1rem; font-size: 1.15rem; color: #f4faf8; }
+.addRow { display: flex; gap: .4rem; margin-bottom: .9rem; }
+.addRow input { flex: 1; background: rgba(6,14,12,.5); border: 1px solid rgba(196,224,215,.16); border-radius: 8px; padding: .5rem .6rem; color: #eef6f3; font: inherit; font-size: .72rem; }
+.addRow button { border: 1px solid rgba(112,222,176,.3); background: rgba(112,222,176,.1); color: #70deb0; border-radius: 8px; padding: .5rem .7rem; font: 650 .68rem inherit; cursor: pointer; white-space: nowrap; }
+.empty { color: #61766f; font-size: .68rem; line-height: 1.5; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.list li { display: flex; align-items: center; gap: .4rem; }
+.stepButton { flex: 1; display: flex; align-items: center; gap: .5rem; border: 1px solid rgba(196,224,215,.1); background: rgba(255,255,255,.02); border-radius: 9px; padding: .5rem .65rem; color: #d5e3de; font: inherit; font-size: .72rem; cursor: pointer; text-align: right; }
+.stepNumber { width: 1.3rem; height: 1.3rem; border-radius: 50%; background: rgba(112,222,176,.12); color: #70deb0; display: grid; place-items: center; font-size: .62rem; font-weight: 800; flex-shrink: 0; }
+.active .stepButton { border-color: #70deb0; background: rgba(112,222,176,.08); }
+.remove { border: 0; background: transparent; color: #61766f; cursor: pointer; font-size: .7rem; padding: .3rem; }
+.remove:hover { color: #ff9daf; }
+.clearAll { width: 100%; margin-top: .9rem; border: 1px solid rgba(196,224,215,.15); background: rgba(255,255,255,.045); color: #c5d5d0; border-radius: 9px; padding: .55rem; font: 650 .68rem inherit; cursor: pointer; }

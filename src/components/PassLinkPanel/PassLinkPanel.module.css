@@ -1,0 +1,19 @@
+.panel { background: linear-gradient(160deg, rgba(24,39,35,.96), rgba(15,27,24,.98)); border: 1px solid rgba(196,224,215,.11); border-radius: 18px; padding: 1.15rem; box-shadow: 0 20px 55px rgba(0,0,0,.25); }
+.empty { display: grid; place-content: center; text-align: center; color: #c5d5d0; min-height: 12rem; }
+.emptyIcon { margin: 0 auto 1rem; width: 3.2rem; height: 3.2rem; display: grid; place-items: center; border: 1px solid rgba(112,222,176,.28); border-radius: 50%; color: #70deb0; font-size: 1.6rem; background: rgba(112,222,176,.06); }
+.empty p { max-width: 13rem; margin: 0; line-height: 1.5; font-weight: 650; font-size: .85rem; }
+.empty span { color: #718780; font-size: .72rem; margin-top: .5rem; display: block; }
+.eyebrow { color: #70deb0; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.title { margin: .25rem 0 0; font-size: 1.15rem; color: #f4faf8; }
+.slots { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }
+.slot { flex: 1; background: rgba(6,14,12,.42); border-radius: 10px; padding: .65rem .7rem; display: grid; gap: .15rem; min-height: 3.6rem; }
+.slotLabel { color: #7e958e; font-size: .62rem; font-weight: 700; }
+.slot strong { color: #edf5f2; font-size: .82rem; }
+.slot small { color: #647b74; font-size: .6rem; }
+.waiting { color: #61766f; font-size: .68rem; margin: 0; }
+.arrow { color: #ffe586; font-size: 1.2rem; }
+.metrics { margin: 1rem 0 0; display: grid; gap: .5rem; }
+.metrics div { display: flex; justify-content: space-between; }
+.metrics dt { color: #80958f; font-size: .72rem; }
+.metrics dd { color: #ffe586; font-size: .8rem; font-weight: 700; margin: 0; direction: ltr; }
+.clear { width: 100%; margin-top: 1rem; border: 1px solid rgba(196,224,215,.15); background: rgba(255,255,255,.045); color: #c5d5d0; border-radius: 9px; padding: .6rem; font: 650 .72rem inherit; cursor: pointer; }

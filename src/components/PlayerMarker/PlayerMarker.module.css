@@ -1,0 +1,19 @@
+.marker { cursor: grab; outline: none; transition: filter 160ms ease, transform 460ms cubic-bezier(.22,.8,.3,1); touch-action: none; }
+.body { stroke: rgba(255,255,255,.86); stroke-width: .32; vector-effect: non-scaling-stroke; transition: r 160ms ease; }
+.blue .body { fill: #2276f3; }
+.red .body { fill: #ec445d; }
+.number { fill: white; font: 700 2.4px/1 system-ui, sans-serif; pointer-events: none; }
+.selectionRing { fill: none; stroke: transparent; stroke-width: .7; vector-effect: non-scaling-stroke; }
+.marker:hover .body, .marker:focus-visible .body { r: 2.75px; }
+.marker:hover { filter: brightness(1.12); }
+.selected { filter: drop-shadow(0 0 1.7px rgba(114, 224, 208, .82)); }
+.selected .selectionRing { stroke: #72e0d0; stroke-dasharray: 2 1.2; }
+.selected .body { r: 2.7px; }
+.fastest { filter: drop-shadow(0 0 2.8px rgba(255, 229, 134, 1)); }
+.fastest .selectionRing { stroke: #ffe586; stroke-dasharray: none; stroke-width: 1; }
+.fastestBadge rect { fill:#ffe586; stroke:#10201b; stroke-width:.22; vector-effect:non-scaling-stroke; }
+.fastestBadge text { fill:#10201b; font:850 1.15px/1 system-ui,sans-serif; pointer-events:none; }
+.focused { filter: drop-shadow(0 0 2.6px rgba(255,255,255,.95)); }
+.dimmed { opacity:.45; }
+.dragging { cursor: grabbing; transition: filter 160ms ease, transform 40ms linear; }
+.nameLabel { fill: #f4faf8; font: 700 1.7px/1 system-ui, sans-serif; paint-order: stroke; stroke: rgba(6,14,12,.85); stroke-width: .5px; pointer-events: none; }
