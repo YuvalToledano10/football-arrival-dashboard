@@ -1,0 +1,6 @@
+.target { pointer-events: none; }
+.pulse { fill: rgba(255, 229, 134, .12); stroke: none; }
+.ring { fill: rgba(11, 21, 19, .55); stroke: #ffe586; stroke-width: .6; vector-effect: non-scaling-stroke; }
+.cross { stroke: #ffe586; stroke-width: .45; vector-effect: non-scaling-stroke; }
+.dot { fill: #fff2b6; }
+.locked .pulse { stroke: rgba(255, 229, 134, .45); stroke-width: .4; vector-effect: non-scaling-stroke; }

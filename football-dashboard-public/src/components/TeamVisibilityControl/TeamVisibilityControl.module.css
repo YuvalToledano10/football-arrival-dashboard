@@ -1,0 +1,7 @@
+.control { border: 0; padding: 0; margin: 0; min-width: 18rem; }
+.control legend { color: #7f9690; font-size: .67rem; font-weight: 700; margin-bottom: .38rem; }
+.control div { display: flex; padding: .18rem; border: 1px solid rgba(196,224,215,.12); border-radius: 9px; background: rgba(6,14,12,.4); }
+.control button { flex: 1; border: 0; border-radius: 6px; padding: .42rem .48rem; color: #728981; background: transparent; font: 650 .62rem/1.15 inherit; cursor: pointer; white-space: nowrap; }
+.control button[aria-pressed="true"] { color: #eaf4f1; background: rgba(112,222,176,.12); box-shadow: inset 0 0 0 1px rgba(112,222,176,.18); }
+.control button:focus-visible { outline: 2px solid #70deb0; outline-offset: 1px; }
+@media(max-width:900px){.control{min-width:min(100%,18rem)}}
