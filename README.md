@@ -5,7 +5,7 @@ An interactive React + TypeScript dashboard that estimates **how quickly each pl
 > Built as a data project for the youth academy of **Hapoel Be'er Sheva FC**, as part of Ben-Gurion University's Game Changers community.
 > **This public version uses synthetic demo data only** — no real player names or measurements are included.
 
-🔗 **Live demo:** _coming soon_
+🔗 **Live demo:** [yuvaltoledano10.github.io/football-arrival-dashboard](https://yuvaltoledano10.github.io/football-arrival-dashboard/) — open it in a desktop browser, select a player and right-click the ball.
 
 ---
 
