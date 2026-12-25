@@ -136,7 +136,7 @@ describe('football coaching flow', () => {
     const pitch = setPitchRect();
 
     clickPlayer('h2');
-    expect(screen.getByRole('heading', { name: 'נועם כהן' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: '#4' })).toBeTruthy();
     expect(screen.getByText('לא נבחרה')).toBeTruthy();
 
     fireEvent.mouseMove(pitch, { clientX: 525, clientY: 340 });
@@ -180,7 +180,7 @@ describe('football coaching flow', () => {
     const timeBefore = readMetric('זמן הגעה משוער');
 
     fireEvent.change(screen.getByLabelText('מערך הקבוצה שלי'), { target: { value: '4-4-2' } });
-    expect(screen.getByRole('heading', { name: 'רועי שחר' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: '#9' })).toBeTruthy();
     expect(readMetric('מרחק מהיעד')).not.toBe(distanceBefore);
     expect(readMetric('זמן הגעה משוער')).not.toBe(timeBefore);
   });
@@ -198,7 +198,7 @@ describe('football coaching flow', () => {
 
     expect(screen.getByTestId('football-pitch').getAttribute('viewBox')).toBe('0 0 100 64');
     expect(screen.getByText('X 50.0 · Y 32.0')).toBeTruthy();
-    expect(screen.getByRole('heading', { name: 'נועם כהן' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: '#4' })).toBeTruthy();
   });
 
   it('supports custom dimensions and rejects invalid values', () => {
@@ -237,10 +237,10 @@ describe('football coaching flow', () => {
     const movedStyle = screen.getByTestId('player-a2').getAttribute('style');
 
     clickPlayer('a2');
-    expect(screen.getByRole('heading', { name: 'תום ארז' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: '#3' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'הקבוצה שלי בלבד' }));
     expect(screen.queryByTestId('player-a2')).toBeNull();
-    expect(screen.queryByRole('heading', { name: 'תום ארז' })).toBeNull();
+    expect(screen.queryByRole('heading', { name: '#3' })).toBeNull();
     expect(screen.getByTestId('player-h2')).toBeTruthy();
 
     fireEvent.click(screen.getByRole('button', { name: 'שתי הקבוצות' }));
@@ -261,7 +261,7 @@ describe('football coaching flow', () => {
     expect(screen.getByTestId('route-a2')).toBeTruthy();
     expect(screen.getByTestId('route-h3')).toBeTruthy();
     expect(screen.getByTestId('comparison-row-h2').textContent).toContain('שחקן מרכזי');
-    expect(screen.getByTestId('comparison-row-a2').textContent).toContain('תום ארז');
+    expect(screen.getByTestId('comparison-row-a2').textContent).toContain('#3');
     await waitFor(() => expect(screen.getByTestId('comparison-row-h2').textContent).toMatch(/\d+\.\d+ שנ׳/));
 
     clickPlayer('h3', 3);
@@ -350,7 +350,7 @@ describe('football coaching flow', () => {
     const initialStyle = screen.getByTestId('player-h2').getAttribute('style');
     dragPlayer('h2', 500, 300);
     expect(screen.getByTestId('player-h2').getAttribute('style')).not.toBe(initialStyle);
-    expect(screen.queryByRole('heading', { name: 'נועם כהן' })).toBeNull();
+    expect(screen.queryByRole('heading', { name: '#4' })).toBeNull();
     expect(screen.queryByTestId('route-h2')).toBeNull();
 
     dragPlayer('h3', -100, 900, 3);
